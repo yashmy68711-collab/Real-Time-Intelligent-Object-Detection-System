@@ -162,6 +162,4 @@ Example:
 - detected_test.jpg
 - detected_zidane.jpg
 
-### Outcome
-Successfully developed an enhanced image-based object detection system that allows users to select images, identify objects, extract confidence scores and bounding-box coordinates, count detected objects, and save annotated results.
 
